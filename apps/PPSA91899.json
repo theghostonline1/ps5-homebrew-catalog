@@ -1,0 +1,15 @@
+{
+  "titleid": "PPSA91899",
+  "name": "RDR2 Launcher",
+  "kind": "tool",
+  "category": "utilities",
+  "description": "Free, unofficial mod for your own copy of Red Dead Redemption 2 (PS4): 60 fps, adaptive triggers and a story mode menu. Not affiliated with Rockstar or Sony.",
+  "license": "GPL-3.0",
+  "author": "theghostonline",
+  "version": "1.0.0",
+  "source_repo": "https://github.com/theghostonline1/RDR2-PS5-PORT",
+  "artifact_url": "https://github.com/theghostonline1/RDR2-PS5-PORT/releases/download/v1.0.0/RDR2-PS5-PORT-PPSA91899.zip",
+  "sha256": "eedc71d196b3dd585c194903dea7bd04ebffb73e5b7b41342562409132eb4ec9",
+  "icon_url": null,
+  "icon_member": "PPSA91899/sce_sys/icon0.png"
+}
